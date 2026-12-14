@@ -1,0 +1,101 @@
+Czy trzeba robić jakąś statystykę dla pomiarów? 
+W jaki sposób wiem, że wyniki są statystycznie istotne i mieszczą się w przedziałach ufności. 
+Używać Średniej arytmetycznej, geometrycznej, harmonicznej czy łącznego czasu wykonania? 
+
+Czy sprawdzać różne sposoby reprezentowania zmiennych znakowych?
+
+algorytmy:
+1. Smith–Waterman - lokalne przyrównywanie sekwencji (czy wystarczy z liniową karą za przerwy?)
+2. Macierz korelacji Pearsona - obliczenia numeryczne, liczby zmiennoprzecinkowe
+3. Knuth–Morris–Pratt - dokładne wyszukiwanie wzorca
+4. GC content - koszt prostych pętli i porównań
+5. Algorytm Dijkstry - analiza sieci interakcji białek
+
+Czy w sytacjach w których ograniczenia reprezentacji danych Numby powinienem ujednolicać obliczenia we wszystkich środowiskach?
+
+Ujednolicać kod dla wszystkich środowisk, czy przygotować implementacje jak najbardziej optymalne dla
+danego środowiska?, np. Numba i Numpy
+
+Czy wystarczy standardowa optymalizacja kompilatora -O3
+
+Czy własne implementacje na podstawie pseudokodów z publikacji naukowych będą wystarczające?
+Czy powinienem porównywać poprawność wyników z istniejącymi bibliotekami, np. Biopythonem
+
+Dane biologiczne, syntetyczne czy oba rodzaje?
+
+Uwzględniać czas potrzebny do skompilowania kodu C? Raczej nie
+
+Jak ustalić gdzie zaczyna się steady state?
+Czy czekać aż wariancja czasu pomiarów osiągnie odpowiednio niski wynik?
+Może patrzeć na współczynnik zmienności z przesuwanym oknem pomiarowym?
+np. porównanie średnich czasów wykonania w dwóch kolejnych niepokrywających się oknach
+
+Wtedy trzeba też mierzyć warmup time, czas pierwszego wywołania itp.
+
+Czy uwzględnić IPC, MPKI i dynamic instruction count?
+
+konspekt
+1. Wstęp
+2. Teoretyczne podstawy wykonywania kodu
+3. Charakterystyka wybranych algorytmów bioinformatycznych
+4. Projekt i implementacja środowiska badawczego
+5. Metodyka badań
+6. Wyniki badań i dyskusja
+7. Podsumowanie i wnioski
+
+1. Wstęp
+- Uzasadnienie wyboru tematu.
+- Znaczenie wydajności obliczeniowej w bioinformatyce.
+- Cel i zakres pracy.
+- Hipoteza badawcza.
+2. Teoretyczne podstawy wykonywania kodu
+- Kompilacja, interpretacja i kompilacja JIT.
+- Kod bajtowy i kod maszynowy.
+- Charakterystyka badanych środowisk:
+  - CPython,
+  - CPython z eksperymentalnym JIT,
+  - PyPy,
+  - Numba.
+- Język C jako referencyjny punkt odniesienia.
+3. Charakterystyka wybranych algorytmów bioinformatycznych
+3.1. Smith–Waterman
+Lokalne przyrównywanie sekwencji, programowanie dynamiczne, liniowa kara za przerwę i traceback.
+3.2. Macierz korelacji Pearsona
+Obliczenia numeryczne, analiza zależności między zmiennymi, zastosowanie w analizie ekspresji genów.
+3.3. Knuth–Morris–Pratt
+Dokładne wyszukiwanie wzorców w sekwencjach biologicznych.
+3.4. GC content
+Obliczanie zawartości guaniny i cytozyny w sekwencjach DNA, badanie wydajności prostych pętli i operacji warunkowych.
+3.5. Algorytm Dijkstry
+Wyznaczanie najkrótszych ścieżek w grafach na przykładzie sieci interakcji białek.
+
+Dla każdego algorytmu zostanie przedstawiona zasada działania, złożoność obliczeniowa, zastosowanie bioinformatyczne oraz charakterystyka wykonywanych operacji.
+4. Projekt i implementacja środowiska badawczego
+- Architektura pipeline'u benchmarkowego.
+- Konfiguracja środowisk wykonawczych.
+- Implementacja algorytmów w Pythonie i C.
+- Przygotowanie danych wejściowych.
+- Weryfikacja poprawności implementacji.
+- Automatyzacja pomiarów i zapisywania wyników.
+- Zapewnienie powtarzalności eksperymentów.
+5. Metodyka badań
+- Charakterystyka sprzętu i oprogramowania.
+- Dobór rozmiarów danych wejściowych.
+- Pomiar czasu wykonania całego programu.
+- Pomiar czasu wykonania samego algorytmu.
+- Analiza fazy rozgrzewania kompilatorów JIT (warm-up).
+- Analiza wydajności w stanie ustalonym (steady state).
+- Pomiar zużycia pamięci.
+- Metody analizy statystycznej wyników.
+6. Wyniki badań i dyskusja
+- Porównanie wydajności dla poszczególnych algorytmów.
+- Wpływ rozmiaru danych wejściowych na wydajność.
+- Wpływ kompilacji JIT na czas wykonania.
+- Porównanie wydajności z implementacjami w C.
+- Zależność pomiędzy charakterystyką algorytmu a wydajnością danego środowiska.
+- Ograniczenia przeprowadzonych badań.
+7. Podsumowanie i wnioski
+- Weryfikacja hipotezy badawczej.
+- Podsumowanie najważniejszych wyników.
+- Ocena przydatności badanych środowisk w bioinformatyce.
+- Możliwości dalszego rozwoju projektu.

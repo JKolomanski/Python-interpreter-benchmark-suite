@@ -1,0 +1,100 @@
+1 env PYTHON_JIT=0 python3.15 -m runners.benchmark CPython datasets/data1.txt datasets/data2.txt 2 -1 -2
+34680,12,AC-GTACT,ACGGTACT
+1 env PYTHON_JIT=1 python3.15 -m runners.benchmark CPython-JIT datasets/data1.txt datasets/data2.txt 2 -1 -2
+32221,12,AC-GTACT,ACGGTACT
+1 pypy3 -m runners.benchmark PyPy datasets/data1.txt datasets/data2.txt 2 -1 -2
+86672,12,AC-GTACT,ACGGTACT
+1 /home/yasha/eng/code/.venv-numba/bin/python -m runners.benchmark Numba datasets/data1.txt datasets/data2.txt 2 -1 -2
+435114995,12,AC-GTACT,ACGGTACT
+1 results/20261214_171956_898998/smith_waterman datasets/data1.txt datasets/data2.txt 2 -1 -2
+2400,12,AC-GTACT,ACGGTACT
+2 env PYTHON_JIT=0 python3.15 -m runners.benchmark CPython datasets/data1.txt datasets/data2.txt 2 -1 -2
+32420,12,AC-GTACT,ACGGTACT
+2 env PYTHON_JIT=1 python3.15 -m runners.benchmark CPython-JIT datasets/data1.txt datasets/data2.txt 2 -1 -2
+32700,12,AC-GTACT,ACGGTACT
+2 pypy3 -m runners.benchmark PyPy datasets/data1.txt datasets/data2.txt 2 -1 -2
+82071,12,AC-GTACT,ACGGTACT
+2 /home/yasha/eng/code/.venv-numba/bin/python -m runners.benchmark Numba datasets/data1.txt datasets/data2.txt 2 -1 -2
+421040394,12,AC-GTACT,ACGGTACT
+2 results/20261214_171956_898998/smith_waterman datasets/data1.txt datasets/data2.txt 2 -1 -2
+2310,12,AC-GTACT,ACGGTACT
+3 env PYTHON_JIT=0 python3.15 -m runners.benchmark CPython datasets/data1.txt datasets/data2.txt 2 -1 -2
+34220,12,AC-GTACT,ACGGTACT
+3 env PYTHON_JIT=1 python3.15 -m runners.benchmark CPython-JIT datasets/data1.txt datasets/data2.txt 2 -1 -2
+31781,12,AC-GTACT,ACGGTACT
+3 pypy3 -m runners.benchmark PyPy datasets/data1.txt datasets/data2.txt 2 -1 -2
+81601,12,AC-GTACT,ACGGTACT
+3 /home/yasha/eng/code/.venv-numba/bin/python -m runners.benchmark Numba datasets/data1.txt datasets/data2.txt 2 -1 -2
+424147923,12,AC-GTACT,ACGGTACT
+3 results/20261214_171956_898998/smith_waterman datasets/data1.txt datasets/data2.txt 2 -1 -2
+2510,12,AC-GTACT,ACGGTACT
+4 env PYTHON_JIT=0 python3.15 -m runners.benchmark CPython datasets/data1.txt datasets/data2.txt 2 -1 -2
+32730,12,AC-GTACT,ACGGTACT
+4 env PYTHON_JIT=1 python3.15 -m runners.benchmark CPython-JIT datasets/data1.txt datasets/data2.txt 2 -1 -2
+32000,12,AC-GTACT,ACGGTACT
+4 pypy3 -m runners.benchmark PyPy datasets/data1.txt datasets/data2.txt 2 -1 -2
+163863,12,AC-GTACT,ACGGTACT
+4 /home/yasha/eng/code/.venv-numba/bin/python -m runners.benchmark Numba datasets/data1.txt datasets/data2.txt 2 -1 -2
+422705345,12,AC-GTACT,ACGGTACT
+4 results/20261214_171956_898998/smith_waterman datasets/data1.txt datasets/data2.txt 2 -1 -2
+3730,12,AC-GTACT,ACGGTACT
+5 env PYTHON_JIT=0 python3.15 -m runners.benchmark CPython datasets/data1.txt datasets/data2.txt 2 -1 -2
+32061,12,AC-GTACT,ACGGTACT
+5 env PYTHON_JIT=1 python3.15 -m runners.benchmark CPython-JIT datasets/data1.txt datasets/data2.txt 2 -1 -2
+31931,12,AC-GTACT,ACGGTACT
+5 pypy3 -m runners.benchmark PyPy datasets/data1.txt datasets/data2.txt 2 -1 -2
+86331,12,AC-GTACT,ACGGTACT
+5 /home/yasha/eng/code/.venv-numba/bin/python -m runners.benchmark Numba datasets/data1.txt datasets/data2.txt 2 -1 -2
+422905504,12,AC-GTACT,ACGGTACT
+5 results/20261214_171956_898998/smith_waterman datasets/data1.txt datasets/data2.txt 2 -1 -2
+2230,12,AC-GTACT,ACGGTACT
+6 env PYTHON_JIT=0 python3.15 -m runners.benchmark CPython datasets/data1.txt datasets/data2.txt 2 -1 -2
+35260,12,AC-GTACT,ACGGTACT
+6 env PYTHON_JIT=1 python3.15 -m runners.benchmark CPython-JIT datasets/data1.txt datasets/data2.txt 2 -1 -2
+32841,12,AC-GTACT,ACGGTACT
+6 pypy3 -m runners.benchmark PyPy datasets/data1.txt datasets/data2.txt 2 -1 -2
+93091,12,AC-GTACT,ACGGTACT
+6 /home/yasha/eng/code/.venv-numba/bin/python -m runners.benchmark Numba datasets/data1.txt datasets/data2.txt 2 -1 -2
+423631611,12,AC-GTACT,ACGGTACT
+6 results/20261214_171956_898998/smith_waterman datasets/data1.txt datasets/data2.txt 2 -1 -2
+2460,12,AC-GTACT,ACGGTACT
+7 env PYTHON_JIT=0 python3.15 -m runners.benchmark CPython datasets/data1.txt datasets/data2.txt 2 -1 -2
+33190,12,AC-GTACT,ACGGTACT
+7 env PYTHON_JIT=1 python3.15 -m runners.benchmark CPython-JIT datasets/data1.txt datasets/data2.txt 2 -1 -2
+45901,12,AC-GTACT,ACGGTACT
+7 pypy3 -m runners.benchmark PyPy datasets/data1.txt datasets/data2.txt 2 -1 -2
+80701,12,AC-GTACT,ACGGTACT
+7 /home/yasha/eng/code/.venv-numba/bin/python -m runners.benchmark Numba datasets/data1.txt datasets/data2.txt 2 -1 -2
+427187676,12,AC-GTACT,ACGGTACT
+7 results/20261214_171956_898998/smith_waterman datasets/data1.txt datasets/data2.txt 2 -1 -2
+2630,12,AC-GTACT,ACGGTACT
+8 env PYTHON_JIT=0 python3.15 -m runners.benchmark CPython datasets/data1.txt datasets/data2.txt 2 -1 -2
+32091,12,AC-GTACT,ACGGTACT
+8 env PYTHON_JIT=1 python3.15 -m runners.benchmark CPython-JIT datasets/data1.txt datasets/data2.txt 2 -1 -2
+31980,12,AC-GTACT,ACGGTACT
+8 pypy3 -m runners.benchmark PyPy datasets/data1.txt datasets/data2.txt 2 -1 -2
+80421,12,AC-GTACT,ACGGTACT
+8 /home/yasha/eng/code/.venv-numba/bin/python -m runners.benchmark Numba datasets/data1.txt datasets/data2.txt 2 -1 -2
+426518549,12,AC-GTACT,ACGGTACT
+8 results/20261214_171956_898998/smith_waterman datasets/data1.txt datasets/data2.txt 2 -1 -2
+2110,12,AC-GTACT,ACGGTACT
+9 env PYTHON_JIT=0 python3.15 -m runners.benchmark CPython datasets/data1.txt datasets/data2.txt 2 -1 -2
+33061,12,AC-GTACT,ACGGTACT
+9 env PYTHON_JIT=1 python3.15 -m runners.benchmark CPython-JIT datasets/data1.txt datasets/data2.txt 2 -1 -2
+31790,12,AC-GTACT,ACGGTACT
+9 pypy3 -m runners.benchmark PyPy datasets/data1.txt datasets/data2.txt 2 -1 -2
+81421,12,AC-GTACT,ACGGTACT
+9 /home/yasha/eng/code/.venv-numba/bin/python -m runners.benchmark Numba datasets/data1.txt datasets/data2.txt 2 -1 -2
+426126610,12,AC-GTACT,ACGGTACT
+9 results/20261214_171956_898998/smith_waterman datasets/data1.txt datasets/data2.txt 2 -1 -2
+2920,12,AC-GTACT,ACGGTACT
+10 env PYTHON_JIT=0 python3.15 -m runners.benchmark CPython datasets/data1.txt datasets/data2.txt 2 -1 -2
+31981,12,AC-GTACT,ACGGTACT
+10 env PYTHON_JIT=1 python3.15 -m runners.benchmark CPython-JIT datasets/data1.txt datasets/data2.txt 2 -1 -2
+32030,12,AC-GTACT,ACGGTACT
+10 pypy3 -m runners.benchmark PyPy datasets/data1.txt datasets/data2.txt 2 -1 -2
+82452,12,AC-GTACT,ACGGTACT
+10 /home/yasha/eng/code/.venv-numba/bin/python -m runners.benchmark Numba datasets/data1.txt datasets/data2.txt 2 -1 -2
+422436280,12,AC-GTACT,ACGGTACT
+10 results/20261214_171956_898998/smith_waterman datasets/data1.txt datasets/data2.txt 2 -1 -2
+2450,12,AC-GTACT,ACGGTACT
